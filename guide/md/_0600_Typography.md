@@ -82,3 +82,4 @@ form.alignText("center").paragraphBox( area, content, 1.5, "middle", false );
 // Use heuristics to estimate font width
 form.fontWidthEstimate(true).paragraphBox( area, content );
 ```
+# updated 2023-08-06T23:47:52
