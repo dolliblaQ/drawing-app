@@ -1,0 +1,24 @@
+{
+  "name": "UIHandler",
+  "source": [
+    [
+      "src/Types.ts",
+      159,
+      21
+    ]
+  ],
+  "kind": "Typealias",
+  "id": 796,
+  "comment": "Typescript type: UIHandler represents a callback function to handle UI actions.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    " Fn(target:UI, pt:PtLike, type:string, evt:MouseEvent)"
+  ]
+}

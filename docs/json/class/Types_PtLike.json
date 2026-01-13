@@ -1,0 +1,26 @@
+{
+  "name": "PtLike",
+  "source": [
+    [
+      "src/Types.ts",
+      21,
+      18
+    ]
+  ],
+  "kind": "Typealias",
+  "id": 750,
+  "comment": "Typescript type: PtLike represents the data of a point. It can be either a Pt instance or an array of numbers.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "Pt",
+    "Float32Array",
+    "number[]"
+  ]
+}

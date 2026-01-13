@@ -1,0 +1,24 @@
+{
+  "name": "DOMFormContext",
+  "source": [
+    [
+      "src/Types.ts",
+      135,
+      26
+    ]
+  ],
+  "kind": "Typealias",
+  "id": 780,
+  "comment": "Typescript type: DOMFormContext represents the current context for an DOMForm.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "{ currentClass:`string`, currentID:`string`, group:`Element`, groupCount:`number`, groupID:`string`, style:`object` }"
+  ]
+}

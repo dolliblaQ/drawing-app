@@ -1,0 +1,750 @@
+{
+  "name": "Polygon",
+  "source": [
+    [
+      "src/Op.ts",
+      1009,
+      20
+    ]
+  ],
+  "kind": "Class",
+  "id": 1261,
+  "comment": "Polygon class provides static functions to create and operate on polygons. A polygon is usually represented as a Group of 3 or more Pts.\nYou can use the static functions as-is, or apply the [`Group.op`](#link) or [`Pt.op`](#link) to enable functional programming.\nSee [Op guide](../guide/Op-0400.html) for details.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "adjacentSides",
+      "source": [
+        [
+          "src/Op.ts",
+          1090,
+          22
+        ]
+      ],
+      "id": 1288,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a Pt in the polygon group, the adjacent sides are the two sides which the Pt touches.",
+          "returns": "Group[]",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "index",
+              "comment": "the target Pt",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "closePath",
+              "comment": "a boolean to specify whether the polygon should be closed (ie, whether the final segment should be counted).\n",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "area",
+      "source": [
+        [
+          "src/Op.ts",
+          1155,
+          13
+        ]
+      ],
+      "id": 1304,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Find the area of a *convex* polygon.",
+          "returns": "any",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> representing a polygon\n",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "bisector",
+      "source": [
+        [
+          "src/Op.ts",
+          1115,
+          17
+        ]
+      ],
+      "id": 1293,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a bisector which is a line that split between two sides of a polygon equally.",
+          "returns": "Pt",
+          "returns_comment": "a bisector Pt that's a normalized unit vector\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "index",
+              "comment": "the Pt in the polygon to bisect from",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "centroid",
+      "source": [
+        [
+          "src/Op.ts",
+          1015,
+          17
+        ]
+      ],
+      "id": 1262,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the centroid of a polygon, which is the average of all its points.",
+          "returns": "Pt",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> representing a polygon\n",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "convexHull",
+      "source": [
+        [
+          "src/Op.ts",
+          1178,
+          19
+        ]
+      ],
+      "id": 1307,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a convex hull of a set of points, using Melkman's algorithm. ([Reference](http://geomalgorithms.com/a12-_hull-3.html)).",
+          "returns": "Group",
+          "returns_comment": "a group of Pt that defines the convex hull polygon\n",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike>",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "sorted",
+              "comment": "a boolean value to indicate if the group is pre-sorted by x position. Default is false.",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromCenter",
+      "source": [
+        [
+          "src/Op.ts",
+          1037,
+          19
+        ]
+      ],
+      "id": 1270,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a regular polygon.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "center",
+              "comment": "The center position of the polygon",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "The radius, ie, a length from the center position to one of the polygon's corners.",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "sides",
+              "comment": "Number of sides\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "hasIntersectCircle",
+      "source": [
+        [
+          "src/Op.ts",
+          1332,
+          27
+        ]
+      ],
+      "id": 1332,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if a convex polygon and a circle has intersections using Separating Axis Theorem.",
+          "returns": "IntersectContext",
+          "returns_comment": "an `IntersectContext` object that stores the intersection info, or undefined if there's no intersection\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt> representing a convex polygon",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> representing a circle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "hasIntersectPoint",
+      "source": [
+        [
+          "src/Op.ts",
+          1311,
+          26
+        ]
+      ],
+      "id": 1328,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if a Pt is inside a convex polygon.",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<PtLike> representing a convex polygon",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "the Pt to check\n",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "hasIntersectPolygon",
+      "source": [
+        [
+          "src/Op.ts",
+          1392,
+          28
+        ]
+      ],
+      "id": 1336,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if two convex polygons have intersections using Separating Axis Theorem.",
+          "returns": "IntersectContext",
+          "returns_comment": "an `IntersectContext` object that stores the intersection info, or undefined if there's no intersection\n",
+          "parameters": [
+            {
+              "name": "poly1",
+              "comment": "a Group or an Iterable<Pt> representing a convex polygon",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "poly2",
+              "comment": "a Group or an Iterable<Pt> representing another convex polygon",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "intersectPolygon2D",
+      "source": [
+        [
+          "src/Op.ts",
+          1457,
+          27
+        ]
+      ],
+      "id": 1340,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Find intersection points of 2 polygons by checking every side of both polygons. Performance may be slow for complex polygons.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "poly1",
+              "comment": "a Group or an Iterable<Pt> representing a polygon",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "poly2",
+              "comment": "a Group or an Iterable<Pt> representing another polygon\n",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "lineAt",
+      "source": [
+        [
+          "src/Op.ts",
+          1052,
+          15
+        ]
+      ],
+      "id": 1275,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a polygon, get one edge using an index.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> representing a polygon",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "index",
+              "comment": "index of a Pt in the Group\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "lines",
+      "source": [
+        [
+          "src/Op.ts",
+          1064,
+          14
+        ]
+      ],
+      "id": 1279,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the line segments in this polygon.",
+          "returns": "Group[]",
+          "returns_comment": "an array of Groups which has 2 Pts in each group\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "closePath",
+              "comment": "a boolean to specify whether the polygon should be closed (ie, whether the final segment should be counted).",
+              "type": "boolean",
+              "default": "true"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "midpoints",
+      "source": [
+        [
+          "src/Op.ts",
+          1078,
+          18
+        ]
+      ],
+      "id": 1283,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a new polygon group that is derived from midpoints in this polygon.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "closePath",
+              "comment": "a boolean to specify whether the polygon should be closed (ie, whether the final segment should be counted).",
+              "type": "boolean",
+              "default": "false"
+            },
+            {
+              "name": "t",
+              "comment": "a value between 0 to 1 for interpolation. Default to 0.5 which will get the middle point.\n",
+              "type": "number",
+              "default": "0.5"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "nearestPt",
+      "source": [
+        [
+          "src/Op.ts",
+          1260,
+          18
+        ]
+      ],
+      "id": 1315,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a target Pt, find a Pt in the polygon's corners that's nearest to it.",
+          "returns": "number",
+          "returns_comment": "an index in the pts indicating the nearest Pt, or -1 if none found\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "Pt to check",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "network",
+      "source": [
+        [
+          "src/Op.ts",
+          1244,
+          16
+        ]
+      ],
+      "id": 1311,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Given a point in the polygon as an origin, get an array of lines that connect all the remaining points to the origin point.",
+          "returns": "Group[]",
+          "returns_comment": "an array of Groups of line segments\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt> representing a polygon",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "originIndex",
+              "comment": "the origin point's index in the polygon",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "perimeter",
+      "source": [
+        [
+          "src/Op.ts",
+          1133,
+          18
+        ]
+      ],
+      "id": 1297,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Find the perimeter of this polygon, ie, the lengths of its sides.",
+          "returns": "{ segments:`Pt`, total:`number` }",
+          "returns_comment": "an object with `total` length, and `segments` which is a Pt that stores each segment's length\n",
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "closePath",
+              "comment": "a boolean to specify whether the polygon should be closed (ie, whether the final segment should be counted).",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "projectAxis",
+      "source": [
+        [
+          "src/Op.ts",
+          1281,
+          20
+        ]
+      ],
+      "id": 1319,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Project axis (eg, for use in Separation Axis Theorem).",
+          "returns": "Pt",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "poly",
+              "comment": "a Group or an Iterable<Pt>",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "unitAxis",
+              "comment": "unit axis for calculating dot product\n",
+              "type": "Pt",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "rectangle",
+      "source": [
+        [
+          "src/Op.ts",
+          1026,
+          18
+        ]
+      ],
+      "id": 1265,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a rectangular polygon. Same as creating a Rectangle and then getting its corners via [`Rectangle.corners`](#link).",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "center",
+              "comment": "center point of the rectangle",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "widthOrSize",
+              "comment": "width as number, or a Pt representing the size of the rectangle",
+              "type": "number | PtLike",
+              "default": false
+            },
+            {
+              "name": "height",
+              "comment": "optional height\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "toRects",
+      "source": [
+        [
+          "src/Op.ts",
+          1475,
+          16
+        ]
+      ],
+      "id": 1344,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a bounding box for each polygon group, as well as a union bounding-box for all groups.",
+          "returns": "Group[]",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "polys",
+              "comment": "an Array/Iterable of (Groups or Iterables<Pt>)\n",
+              "type": "Iterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

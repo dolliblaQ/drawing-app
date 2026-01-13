@@ -1,0 +1,1634 @@
+{
+  "name": "HTMLForm",
+  "source": [
+    [
+      "src/Dom.ts",
+      376,
+      21
+    ]
+  ],
+  "kind": "Class",
+  "id": 5863,
+  "comment": "**[Experimental]** HTMLForm is an implementation of abstract class [`VisualForm`](#link). It provide methods to express Pts on [`HTMLSpace`](#link). Note that this is currently experimental and may change in future.",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Dom.ts",
+          411,
+          35
+        ]
+      ],
+      "id": 5891,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a new `HTMLForm`. Alternatively, you can use [`HTMLSpace.getForm`](#link) function to get an instance of HTMLForm.",
+          "returns": "HTMLForm",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "space",
+              "comment": "the space to use\n",
+              "type": "HTMLSpace",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "currentFont",
+      "source": [
+        [
+          "src/Form.ts",
+          52,
+          17
+        ]
+      ],
+      "id": 6027,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.currentFont",
+      "comment": "Get the current font in use in this form.",
+      "getter": {
+        "type": "Font"
+      },
+      "setter": false
+    },
+    {
+      "name": "filled",
+      "source": [
+        [
+          "src/Form.ts",
+          38,
+          12
+        ],
+        [
+          "src/Form.ts",
+          39,
+          12
+        ]
+      ],
+      "id": 6019,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.filled",
+      "comment": "Check whether this form currently has fill style.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "b",
+          "comment": "",
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "ready",
+      "source": [
+        [
+          "src/Form.ts",
+          18,
+          11
+        ]
+      ],
+      "id": 6063,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Form.ready",
+      "comment": "get whether the Form has received the Space's rendering context.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "space",
+      "source": [
+        [
+          "src/Dom.ts",
+          432,
+          11
+        ]
+      ],
+      "id": 5894,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the corresponding space for this form",
+      "getter": {
+        "type": "HTMLSpace"
+      },
+      "setter": false
+    },
+    {
+      "name": "stroked",
+      "source": [
+        [
+          "src/Form.ts",
+          45,
+          13
+        ],
+        [
+          "src/Form.ts",
+          46,
+          13
+        ]
+      ],
+      "id": 6023,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.stroked",
+      "comment": "Check whether this form currently has stroke style.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "b",
+          "comment": "",
+          "type": "boolean",
+          "default": false
+        }
+      }
+    }
+  ],
+  "methods": [
+    {
+      "name": "alpha",
+      "source": [
+        [
+          "src/Dom.ts",
+          452,
+          7
+        ]
+      ],
+      "id": 5901,
+      "flags": {},
+      "overrides": "VisualForm.alpha",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set current alpha value.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "a",
+              "comment": "alpha value between 0 and 1\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.alpha(0.6)`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "arc",
+      "source": [
+        [
+          "src/Dom.ts",
+          833,
+          5
+        ]
+      ],
+      "id": 6003,
+      "flags": {},
+      "overrides": "VisualForm.arc",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Arc is not implemented in HTMLForm.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "startAngle",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "endAngle",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "cc",
+              "comment": "",
+              "type": "boolean",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "circle",
+      "source": [
+        [
+          "src/Dom.ts",
+          724,
+          8
+        ]
+      ],
+      "id": 5972,
+      "flags": {},
+      "overrides": "VisualForm.circle",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Draw a circle.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "usually a Group of 2 Pts, but it can also take an array of two numeric arrays [ [position], [size] ]",
+              "type": "GroupLike | number[][]",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "see",
+              "text": "[`Circle.fromCenter`](./?p=Op_Circle#function_fromCenter)\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "circles",
+      "source": [
+        [
+          "src/Form.ts",
+          160,
+          9
+        ]
+      ],
+      "id": 6048,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.circles",
+      "signatures": [
+        {
+          "comment": "Draw multiple circles at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "groups",
+              "comment": "an array of Groups that defines multiple circles\n",
+              "type": "GroupLike[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "cls",
+      "source": [
+        [
+          "src/Dom.ts",
+          511,
+          5
+        ]
+      ],
+      "id": 5916,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Add custom class to the created element.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "custom class name or `false` to reset it",
+              "type": "string | boolean",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.fill(\"#f00\").cls(\"myClass\").rects(r)` `form.cls(false).circles(c)`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fill",
+      "source": [
+        [
+          "src/Dom.ts",
+          463,
+          6
+        ]
+      ],
+      "id": 5904,
+      "flags": {},
+      "overrides": "VisualForm.fill",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set current fill style. Provide a valid color string or `false` to specify no fill color.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "fill color\n",
+              "type": "string | boolean",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.fill(\"#F90\")`, `form.fill(\"rgba(0,0,0,.5\")`, `form.fill(false)`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fillOnly",
+      "source": [
+        [
+          "src/Form.ts",
+          92,
+          10
+        ]
+      ],
+      "id": 6034,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.fillOnly",
+      "signatures": [
+        {
+          "comment": "Set current fill style and remove stroke style. (not implemented here  -- to be implemented in subclasses).",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "fill color as string or `false` to specify transparent.\n",
+              "type": "string | boolean",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fillText",
+      "source": [
+        [
+          "src/Dom.ts",
+          500,
+          10
+        ]
+      ],
+      "id": 5913,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set current text color style. Provide a valid color string.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "fill color\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.fill(\"#F90\")`, `form.fill(\"rgba(0,0,0,.5\")`, `form.fill(false)`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "font",
+      "source": [
+        [
+          "src/Dom.ts",
+          530,
+          6
+        ]
+      ],
+      "id": 5919,
+      "flags": {},
+      "overrides": "VisualForm.font",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set the current font.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "sizeOrFont",
+              "comment": "either a number to specify font-size, or a `Font` object to specify all font properties",
+              "type": "number | Font",
+              "default": false
+            },
+            {
+              "name": "weight",
+              "comment": "Optional font-weight string such as \"bold\"",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "style",
+              "comment": "Optional font-style string such as \"italic\"",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "lineHeight",
+              "comment": "Optional line-height number suchas 1.5",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "family",
+              "comment": "Optional font-family such as \"Helvetica, sans-serif\"",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.font( myFont )`, `form.font(14, \"bold\")`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "line",
+      "source": [
+        [
+          "src/Dom.ts",
+          842,
+          6
+        ]
+      ],
+      "id": 6010,
+      "flags": {},
+      "overrides": "VisualForm.line",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Line is not implemented in HTMLForm.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "",
+              "type": "GroupLike | number[][]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "lines",
+      "source": [
+        [
+          "src/Form.ts",
+          196,
+          7
+        ]
+      ],
+      "id": 6054,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.lines",
+      "signatures": [
+        {
+          "comment": "Draw multiple lines at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "groups",
+              "comment": "An array of Groups of Pts\n",
+              "type": "GroupLike[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "log",
+      "source": [
+        [
+          "src/Dom.ts",
+          824,
+          5
+        ]
+      ],
+      "id": 6000,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A convenient way to draw some text on canvas for logging or debugging. It'll be draw on the top-left of the canvas as an overlay.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "txt",
+              "comment": "text\n",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "nextID",
+      "source": [
+        [
+          "src/Dom.ts",
+          590,
+          8
+        ]
+      ],
+      "id": 5935,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get next available id in the current group.",
+          "returns": "string",
+          "returns_comment": "an id string\n",
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "point",
+      "source": [
+        [
+          "src/Dom.ts",
+          696,
+          7
+        ]
+      ],
+      "id": 5962,
+      "flags": {},
+      "overrides": "VisualForm.point",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Draws a point.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "radius of the point. Default is 5.",
+              "type": "number",
+              "default": "5"
+            },
+            {
+              "name": "shape",
+              "comment": "The shape of the point. Defaults to \"square\", but it can be \"circle\" or a custom shape function in your own implementation.",
+              "type": "string",
+              "default": "\"square\""
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.point( p )`, `form.point( p, 10, \"circle\" )`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "points",
+      "source": [
+        [
+          "src/Form.ts",
+          138,
+          8
+        ]
+      ],
+      "id": 6043,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.points",
+      "signatures": [
+        {
+          "comment": "Draw multiple points at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "an array of Pt or an array of number arrays",
+              "type": "GroupLike | number[][]",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "radius of the point. Default is 5.",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "shape",
+              "comment": "The shape of the point. Defaults to \"square\", but it can be \"circle\" or a custom shape function in your own implementation.\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "polygon",
+      "source": [
+        [
+          "src/Dom.ts",
+          852,
+          9
+        ]
+      ],
+      "id": 6013,
+      "flags": {},
+      "overrides": "VisualForm.polygon",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Polygon is not implemented in HTMLForm.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "\n",
+              "type": "GroupLike | number[][]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "polygons",
+      "source": [
+        [
+          "src/Form.ts",
+          212,
+          10
+        ]
+      ],
+      "id": 6057,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.polygons",
+      "signatures": [
+        {
+          "comment": "Draw multiple polygons at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "groups",
+              "comment": "An array of Groups of Pts\n",
+              "type": "GroupLike[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "rect",
+      "source": [
+        [
+          "src/Dom.ts",
+          780,
+          6
+        ]
+      ],
+      "id": 5988,
+      "flags": {},
+      "overrides": "VisualForm.rect",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Draw a rectangle.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> with 2 Pt specifying the top-left and bottom-right positions.\n",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "rects",
+      "source": [
+        [
+          "src/Form.ts",
+          229,
+          7
+        ]
+      ],
+      "id": 6060,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.rects",
+      "signatures": [
+        {
+          "comment": "Draw multiple rectangles at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "groups",
+              "comment": "An array of Groups of Pts\n",
+              "type": "GroupLike[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "reset",
+      "source": [
+        [
+          "src/Dom.ts",
+          551,
+          7
+        ]
+      ],
+      "id": 5926,
+      "flags": {},
+      "overrides": "VisualForm.reset",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Reset the context's common styles to this form's styles. This supports using multiple forms on the same canvas context.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "scope",
+      "source": [
+        [
+          "src/Dom.ts",
+          580,
+          7
+        ]
+      ],
+      "id": 5932,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set the current group scope to an item added into space, in order to keep track of any point, circle, etc created within it. The item must have an `animateID` property, so that elements created within the item will have generated IDs like \"item-{animateID}-{count}\".",
+          "returns": "object",
+          "returns_comment": "this form's context\n",
+          "parameters": [
+            {
+              "name": "item",
+              "comment": "a \"player\" item that's added to space (see `space.add(...)`) and has an `animateID` property",
+              "type": "IPlayer",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "source": [
+        [
+          "src/Dom.ts",
+          752,
+          8
+        ]
+      ],
+      "id": 5980,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Draw a square, given a center and its half-size.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "center Pt",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "halfsize",
+              "comment": "half-size\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "squares",
+      "source": [
+        [
+          "src/Form.ts",
+          169,
+          9
+        ]
+      ],
+      "id": 6051,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.squares",
+      "signatures": [
+        {
+          "comment": "Draw multiple squares at once.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "groups",
+              "comment": "an array of Groups that defines multiple circles\n",
+              "type": "GroupLike[]",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "stroke",
+      "source": [
+        [
+          "src/Dom.ts",
+          482,
+          8
+        ]
+      ],
+      "id": 5907,
+      "flags": {},
+      "overrides": "VisualForm.stroke",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set current stroke style. Provide a valid color string or `false` to specify no stroke color.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "stroke color which can be as color, gradient, or pattern. (See [canvas documentation](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/strokeStyle))",
+              "type": "string | boolean",
+              "default": false
+            },
+            {
+              "name": "width",
+              "comment": "Optional value (can be floating point) to set line width",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "linejoin",
+              "comment": "not implemented in HTMLForm",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "linecap",
+              "comment": "not implemented in HTMLForm\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`form.stroke(\"#F90\")`, `form.stroke(\"rgba(0,0,0,.5\")`, `form.stroke(false)`, `form.stroke(\"#000\", 0.5, 'round', 'square')`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "strokeOnly",
+      "source": [
+        [
+          "src/Form.ts",
+          117,
+          12
+        ]
+      ],
+      "id": 6037,
+      "flags": {},
+      "overrides": false,
+      "inherits": "VisualForm.strokeOnly",
+      "signatures": [
+        {
+          "comment": "Set stroke style and remove fill style. (not implemented here  -- to be implemented in subclasses).",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "c",
+              "comment": "stroke color as string or `false` to specify transparent.",
+              "type": "string | boolean",
+              "default": false
+            },
+            {
+              "name": "width",
+              "comment": "Optional value (can be floating point) to set line width",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "linejoin",
+              "comment": "Optional string to set line joint style. Can be \"miter\", \"bevel\", or \"round\".",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "linecap",
+              "comment": "Optional string to set line cap style. Can be \"butt\", \"round\", or \"square\".\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "styleTo",
+      "source": [
+        [
+          "src/Dom.ts",
+          441,
+          19
+        ]
+      ],
+      "id": 5896,
+      "flags": {
+        "isProtected": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Usually not used directly. This updates a style in `_ctx` context or throw an Error if the style doesn't exist.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "k",
+              "comment": "style key",
+              "type": "any",
+              "default": false
+            },
+            {
+              "name": "v",
+              "comment": "style value",
+              "type": "any",
+              "default": false
+            },
+            {
+              "name": "unit",
+              "comment": "Optional unit like 'px' to append to value\n",
+              "type": "string",
+              "default": "\"\""
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "text",
+      "source": [
+        [
+          "src/Dom.ts",
+          813,
+          6
+        ]
+      ],
+      "id": 5996,
+      "flags": {},
+      "overrides": "VisualForm.text",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Draw text on canvas.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "txt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "updateScope",
+      "source": [
+        [
+          "src/Dom.ts",
+          566,
+          13
+        ]
+      ],
+      "id": 5928,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set this form's group scope by an ID, and optionally define the group's parent element. A group scope keeps track of elements by their generated IDs, and updates their properties as needed. See also `scope()`.",
+          "returns": "object",
+          "returns_comment": "this form's context\n",
+          "parameters": [
+            {
+              "name": "group_id",
+              "comment": "a string to use as prefix for the group's id. For example, group_id \"hello\" will create elements with id like \"hello-1\", \"hello-2\", etc",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "group",
+              "comment": "Optional DOM element to define this group's parent element",
+              "type": "Element",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "circle",
+      "source": [
+        [
+          "src/Dom.ts",
+          710,
+          15
+        ]
+      ],
+      "id": 5967,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to draw a circle.",
+          "returns": "Element",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object of HTMLForm",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "center position of the circle",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "radius of the circle\n",
+              "type": "number",
+              "default": "10"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "getID",
+      "source": [
+        [
+          "src/Dom.ts",
+          601,
+          14
+        ]
+      ],
+      "id": 5937,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to generate an ID string based on a context object.",
+          "returns": "string",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object for an HTMLForm\n",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "point",
+      "source": [
+        [
+          "src/Dom.ts",
+          680,
+          14
+        ]
+      ],
+      "id": 5956,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to draws a point.",
+          "returns": "Element",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object of HTMLForm",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "a Pt object or numeric array",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "radius of the point. Default is 5.",
+              "type": "number",
+              "default": "5"
+            },
+            {
+              "name": "shape",
+              "comment": "The shape of the point. Defaults to \"square\", but it can be \"circle\" or a custom shape function in your own implementation.",
+              "type": "string",
+              "default": "\"square\""
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`HTMLForm.point( p )`, `HTMLForm.point( p, 10, \"circle\" )`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rect",
+      "source": [
+        [
+          "src/Dom.ts",
+          764,
+          13
+        ]
+      ],
+      "id": 5984,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to draw a rectangle.",
+          "returns": "Element",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object of HTMLForm",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> with 2 Pt specifying the top-left and bottom-right positions.\n",
+              "type": "PtLikeIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "rectStyle",
+      "source": [
+        [
+          "src/Dom.ts",
+          653,
+          18
+        ]
+      ],
+      "id": 5947,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A helper function to set top, left, width, height of DOM element.",
+          "returns": "DOMFormContext",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "size",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "scopeID",
+      "source": [
+        [
+          "src/Dom.ts",
+          610,
+          16
+        ]
+      ],
+      "id": 5940,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to generate an ID string for a scope, based on a \"player\" item in the Space.",
+          "returns": "string",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "item",
+              "comment": "a \"player\" item that's added to space (see `space.add(...)`) and has an `animateID` property\n",
+              "type": "IPlayer",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "source": [
+        [
+          "src/Dom.ts",
+          738,
+          15
+        ]
+      ],
+      "id": 5975,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to draw a square.",
+          "returns": "HTMLElement",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object of HTMLForm",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "center position of the square",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "halfsize",
+              "comment": "half size of the square\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "style",
+      "source": [
+        [
+          "src/Dom.ts",
+          622,
+          14
+        ]
+      ],
+      "id": 5943,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to help adding style object to an element. This put all styles into `style` attribute instead of individual attributes, so that the styles can be parsed by Adobe Illustrator.",
+          "returns": "Element",
+          "returns_comment": "DOM element\n",
+          "parameters": [
+            {
+              "name": "elem",
+              "comment": "A DOM element to add to",
+              "type": "Element",
+              "default": false
+            },
+            {
+              "name": "styles",
+              "comment": "an object of style properties",
+              "type": "object",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`HTMLForm.style(elem, {fill: \"#f90\", stroke: false})`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "text",
+      "source": [
+        [
+          "src/Dom.ts",
+          795,
+          13
+        ]
+      ],
+      "id": 5991,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A static function to draw text.",
+          "returns": "Element",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "a context object of HTMLForm",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "txt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "textStyle",
+      "source": [
+        [
+          "src/Dom.ts",
+          666,
+          18
+        ]
+      ],
+      "id": 5952,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "A helper function to set the top and left position styling of text DOM context.",
+          "returns": "DOMFormContext",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ctx",
+              "comment": "context to add style to",
+              "type": "DOMFormContext",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "a Pt object or numeric array determining the top-left position of the text\n",
+              "type": "PtLike",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "domID",
+      "source": [
+        [
+          "src/Dom.ts",
+          408,
+          14
+        ]
+      ],
+      "id": 5888,
+      "flags": {
+        "isStatic": true
+      },
+      "type": "domID",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "groupID",
+      "source": [
+        [
+          "src/Dom.ts",
+          407,
+          16
+        ]
+      ],
+      "id": 5887,
+      "flags": {
+        "isStatic": true
+      },
+      "type": "groupID",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [
+    "VisualForm"
+  ],
+  "implements": []
+}

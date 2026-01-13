@@ -1,0 +1,408 @@
+{
+  "name": "Circle",
+  "source": [
+    [
+      "src/Op.ts",
+      631,
+      19
+    ]
+  ],
+  "kind": "Class",
+  "id": 1180,
+  "comment": "Circle class provides static functions to create and operate on circles. A circle is usually represented as a Group of 2 Pts, where the first Pt specifies the center, and the second Pt specifies the radius.\nYou can use the static functions as-is, or apply the [`Group.op`](#link) or [`Pt.op`](#link) to enable functional programming.\nSee [Op guide](../guide/Op-0400.html) for details.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "fromCenter",
+      "source": [
+        [
+          "src/Op.ts",
+          675,
+          19
+        ]
+      ],
+      "id": 1189,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a circle based on a center point and a radius.",
+          "returns": "Group",
+          "returns_comment": "a Group that represents a circle\n",
+          "parameters": [
+            {
+              "name": "pt",
+              "comment": "center point of circle",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "radius",
+              "comment": "radius of circle",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromRect",
+      "source": [
+        [
+          "src/Op.ts",
+          640,
+          17
+        ]
+      ],
+      "id": 1181,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a circle that either fits within, or encloses, a rectangle.",
+          "returns": "Group",
+          "returns_comment": "a Group that represents a circle\n",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<PtLike> with 2 Pt representing a rectangle",
+              "type": "PtLikeIterable",
+              "default": false
+            },
+            {
+              "name": "enclose",
+              "comment": "if `true`, the circle will enclose the rectangle. Default is `false`, which will fit the circle inside the rectangle.",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromTriangle",
+      "source": [
+        [
+          "src/Op.ts",
+          660,
+          21
+        ]
+      ],
+      "id": 1185,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a circle that either fits within, or encloses, a triangle. Same as [`Triangle.circumcircle`](#link) or [`Triangle.incircle`](#link).",
+          "returns": "Group",
+          "returns_comment": "a Group that represents a circle\n",
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<Pt> with 3 Pt representing a rectangle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "enclose",
+              "comment": "if `true`, the circle will enclose the triangle. Default is `false`, which will fit the circle inside the triangle.",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "intersectCircle2D",
+      "source": [
+        [
+          "src/Op.ts",
+          756,
+          26
+        ]
+      ],
+      "id": 1206,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the intersection points between two circles.",
+          "returns": "Group",
+          "returns_comment": "a Group of intersection points, or an empty Group if no intersection is found\n",
+          "parameters": [
+            {
+              "name": "circle1",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "circle2",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "intersectLine2D",
+      "source": [
+        [
+          "src/Op.ts",
+          735,
+          24
+        ]
+      ],
+      "id": 1202,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the intersection points between a circle and a line segment.",
+          "returns": "Group",
+          "returns_comment": "a Group of intersection points, or an empty Group if no intersection is found\n",
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "line",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a line",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "intersectRay2D",
+      "source": [
+        [
+          "src/Op.ts",
+          699,
+          23
+        ]
+      ],
+      "id": 1198,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get the intersection points between a circle and a ray (infinite line).",
+          "returns": "Group",
+          "returns_comment": "a Group of intersection points, or an empty Group if no intersection is found\n",
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "ray",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a ray",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "intersectRect2D",
+      "source": [
+        [
+          "src/Op.ts",
+          793,
+          24
+        ]
+      ],
+      "id": 1210,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Quick way to check rectangle intersection with a circle.\nFor more optimized implementation, store the rectangle's sides separately (eg, [`Rectangle.sides`](#link)) and use [`Polygon.intersectPolygon2D()`](#link).",
+          "returns": "Group",
+          "returns_comment": "a Group of intersection points, or an empty Group if no intersection is found\n",
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "rect",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a rectangle",
+              "type": "PtIterable",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "toRect",
+      "source": [
+        [
+          "src/Op.ts",
+          813,
+          15
+        ]
+      ],
+      "id": 1214,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a rectangle that either fits within or encloses this circle. See also [`Rectangle.toCircle`](#link)",
+          "returns": "Group",
+          "returns_comment": "a Group representing a rectangle\n",
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "within",
+              "comment": "if `true`, the rectangle will be within the circle. If `false`, the rectangle will enclose the circle.",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "toTriangle",
+      "source": [
+        [
+          "src/Op.ts",
+          830,
+          19
+        ]
+      ],
+      "id": 1218,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a triangle that fits within this circle.",
+          "returns": "Group",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "circle",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "within",
+              "comment": "if `true`, the triangle will be within the circle. If `false`, the triangle will enclose the circle.\n",
+              "type": "boolean",
+              "default": "true"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "withinBound",
+      "source": [
+        [
+          "src/Op.ts",
+          686,
+          20
+        ]
+      ],
+      "id": 1193,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Check if a point is within a circle.",
+          "returns": "boolean",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "pts",
+              "comment": "a Group or an Iterable<Pt> with 2 Pt representing a circle",
+              "type": "PtIterable",
+              "default": false
+            },
+            {
+              "name": "pt",
+              "comment": "the point to checks",
+              "type": "PtLike",
+              "default": false
+            },
+            {
+              "name": "threshold",
+              "comment": "an optional small number to set threshold. Default is 0.\n",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

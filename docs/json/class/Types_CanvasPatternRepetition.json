@@ -1,0 +1,27 @@
+{
+  "name": "CanvasPatternRepetition",
+  "source": [
+    [
+      "src/Types.ts",
+      233,
+      35
+    ]
+  ],
+  "kind": "Typealias",
+  "id": 853,
+  "comment": "Typescript type: CanvasPatternRepetition represents the string options to specify pattern repetition",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "repeat",
+    "repeat-x",
+    "repeat-y",
+    "no-repeat"
+  ]
+}

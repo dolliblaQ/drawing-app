@@ -1,0 +1,86 @@
+{
+  "name": "ITimer",
+  "source": [
+    [
+      "src/Types.ts",
+      73,
+      23
+    ]
+  ],
+  "kind": "Interface",
+  "id": 459,
+  "comment": "Typescript interface: ITimer represents a time-recording object.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [
+    {
+      "name": "diff",
+      "source": [
+        [
+          "src/Types.ts",
+          75,
+          6
+        ]
+      ],
+      "id": 461,
+      "flags": {},
+      "type": "diff",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "end",
+      "source": [
+        [
+          "src/Types.ts",
+          76,
+          5
+        ]
+      ],
+      "id": 462,
+      "flags": {},
+      "type": "end",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "min",
+      "source": [
+        [
+          "src/Types.ts",
+          77,
+          5
+        ]
+      ],
+      "id": 463,
+      "flags": {},
+      "type": "min",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "prev",
+      "source": [
+        [
+          "src/Types.ts",
+          74,
+          6
+        ]
+      ],
+      "id": 460,
+      "flags": {},
+      "type": "prev",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

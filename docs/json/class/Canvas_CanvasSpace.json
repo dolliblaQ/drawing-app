@@ -1,0 +1,1495 @@
+{
+  "name": "CanvasSpace",
+  "source": [
+    [
+      "src/Canvas.ts",
+      19,
+      24
+    ]
+  ],
+  "kind": "Class",
+  "id": 3539,
+  "comment": "CanvasSpace is an implementation of the abstract class [`Space`](#link). It represents a space for HTML Canvas.\nLearn more about the concept of Space in [this guide](../guide/Space-0500.html).",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Canvas.ts",
+          33,
+          35
+        ]
+      ],
+      "id": 3550,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a CanvasSpace which represents a HTML Canvas Space",
+          "returns": "CanvasSpace",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "elem",
+              "comment": "Specify an element by its \"id\" attribute as string, or by the element object itself. An element can be an existing `<canvas>`, or a `<div>` container in which a new `<canvas>` will be created. If left empty, a `<div id=\"pt_container\"><canvas id=\"pt\" /></div>` will be added to DOM. Use css to customize its appearance if needed.",
+              "type": "string | Element",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "an optional callback `function(boundingBox, spaceElement)` to be called when canvas is appended and ready. Alternatively, a \"ready\" event will also be fired from the `<canvas>` element when it's appended, which can be traced with `spaceInstance.canvas.addEventListener(\"ready\")`",
+              "type": "Function",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`new CanvasSpace( \"#myElementID\" )`\n"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "autoResize",
+      "source": [
+        [
+          "src/Canvas.ts",
+          174,
+          16
+        ],
+        [
+          "src/Canvas.ts",
+          183,
+          16
+        ]
+      ],
+      "id": 3564,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Set whether the canvas element should resize when its container is resized.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "auto",
+          "comment": "a boolean value indicating if auto size is set\n",
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "background",
+      "source": [
+        [
+          "src/Canvas.ts",
+          254,
+          16
+        ],
+        [
+          "src/Canvas.ts",
+          255,
+          16
+        ]
+      ],
+      "id": 3575,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Set a background color for this canvas. Alternatively, you may use `clear()` function.",
+      "getter": {
+        "type": "string"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "bg",
+          "comment": "background color as hex or rgba string\n",
+          "type": "string",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "center",
+      "source": [
+        [
+          "src/Space.ts",
+          252,
+          12
+        ]
+      ],
+      "id": 3776,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.center",
+      "comment": "The center of this space's bounding box.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    },
+    {
+      "name": "ctx",
+      "source": [
+        [
+          "src/Canvas.ts",
+          323,
+          16
+        ]
+      ],
+      "id": 3595,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the rendering context of canvas",
+      "getter": {
+        "type": "PtsCanvasRenderingContext2D"
+      },
+      "setter": false
+    },
+    {
+      "name": "customRendering",
+      "source": [
+        [
+          "src/Space.ts",
+          221,
+          21
+        ],
+        [
+          "src/Space.ts",
+          222,
+          21
+        ]
+      ],
+      "id": 3756,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.customRendering",
+      "comment": "Set a custom rendering function `fn(graphics_context, canvas_space)` if needed.",
+      "getter": {
+        "type": ""
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "f",
+          "comment": "",
+          "type": " Fn(context:any, self:Space)",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "element",
+      "source": [
+        [
+          "src/Canvas.ts",
+          298,
+          13
+        ]
+      ],
+      "id": 3589,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the html canvas element",
+      "getter": {
+        "type": "HTMLCanvasElement"
+      },
+      "setter": false
+    },
+    {
+      "name": "hasOffscreen",
+      "source": [
+        [
+          "src/Canvas.ts",
+          269,
+          25
+        ]
+      ],
+      "id": 3581,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "comment": "Check if an offscreen canvas is created",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "height",
+      "source": [
+        [
+          "src/Space.ts",
+          264,
+          12
+        ]
+      ],
+      "id": 3780,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.height",
+      "comment": "The height of this space's bounding box.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    },
+    {
+      "name": "innerBound",
+      "source": [
+        [
+          "src/Space.ts",
+          240,
+          23
+        ]
+      ],
+      "id": 3772,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": "Space.innerBound",
+      "comment": "The inner bounding box of the space, excluding its positions.",
+      "getter": {
+        "type": "Bound"
+      },
+      "setter": false
+    },
+    {
+      "name": "isPlaying",
+      "source": [
+        [
+          "src/Space.ts",
+          228,
+          15
+        ]
+      ],
+      "id": 3768,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.isPlaying",
+      "comment": "Indicate whether the animation is playing.",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "offscreenCanvas",
+      "source": [
+        [
+          "src/Canvas.ts",
+          283,
+          28
+        ]
+      ],
+      "id": 3585,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the offscreen canvas element",
+      "getter": {
+        "type": "HTMLCanvasElement"
+      },
+      "setter": false
+    },
+    {
+      "name": "offscreenCtx",
+      "source": [
+        [
+          "src/Canvas.ts",
+          277,
+          25
+        ]
+      ],
+      "id": 3583,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the rendering context of offscreen canvas (if created via `setup()`)",
+      "getter": {
+        "type": "PtsCanvasRenderingContext2D"
+      },
+      "setter": false
+    },
+    {
+      "name": "outerBound",
+      "source": [
+        [
+          "src/Space.ts",
+          234,
+          16
+        ]
+      ],
+      "id": 3770,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.outerBound",
+      "comment": "The outer bounding box which includes its positions.",
+      "getter": {
+        "type": "Bound"
+      },
+      "setter": false
+    },
+    {
+      "name": "parent",
+      "source": [
+        [
+          "src/Canvas.ts",
+          306,
+          12
+        ]
+      ],
+      "id": 3591,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Get the parent element that contains the canvas element",
+      "getter": {
+        "type": "Element"
+      },
+      "setter": false
+    },
+    {
+      "name": "pixelScale",
+      "source": [
+        [
+          "src/Canvas.ts",
+          261,
+          23
+        ]
+      ],
+      "id": 3579,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "comment": "`pixelScale` property returns a number that let you determine if the screen is \"retina\" (when value >= 2)",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    },
+    {
+      "name": "pointer",
+      "source": [
+        [
+          "src/Space.ts",
+          311,
+          20
+        ]
+      ],
+      "id": 3622,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": false,
+      "inherits": "MultiTouchSpace.pointer",
+      "comment": "Get the mouse or touch pointer that stores the last action.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    },
+    {
+      "name": "ready",
+      "source": [
+        [
+          "src/Canvas.ts",
+          314,
+          11
+        ]
+      ],
+      "id": 3593,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "A property to indicate if the Space is ready",
+      "getter": {
+        "type": "boolean"
+      },
+      "setter": false
+    },
+    {
+      "name": "size",
+      "source": [
+        [
+          "src/Space.ts",
+          246,
+          10
+        ]
+      ],
+      "id": 3774,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.size",
+      "comment": "The size of this space's bounding box.",
+      "getter": {
+        "type": "Pt"
+      },
+      "setter": false
+    },
+    {
+      "name": "width",
+      "source": [
+        [
+          "src/Space.ts",
+          258,
+          11
+        ]
+      ],
+      "id": 3778,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.width",
+      "comment": "The width of this space's bounding box.",
+      "getter": {
+        "type": "number"
+      },
+      "setter": false
+    }
+  ],
+  "methods": [
+    {
+      "name": "add",
+      "source": [
+        [
+          "src/Space.ts",
+          66,
+          5
+        ]
+      ],
+      "id": 3729,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.add",
+      "signatures": [
+        {
+          "comment": "Add an [`IPlayer`](#link) object or a [`AnimateCallbackFn`](#link) callback function to handle events in this Space. An IPlayer is an object with the following callback functions:\n- required: `animate: fn( time, ftime, space )`\n- optional: `start: fn(bound, space)`\n- optional: `resize: fn( size, event )`\n- optional: `action: fn( type, x, y, event )`\nSubclasses of Space may define other callback functions.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "p",
+              "comment": "",
+              "type": "IPlayer | AnimateCallbackFn",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "bindCanvas",
+      "source": [
+        [
+          "src/Space.ts",
+          324,
+          12
+        ]
+      ],
+      "id": 3624,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.bindCanvas",
+      "signatures": [
+        {
+          "comment": "Bind event listener in canvas element. You can also use [`MultiTouchSpace.bindMouse`](#link) or [`MultiTouchSpace.bindTouch`](#link) to bind mouse or touch events conveniently.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "an event string such as \"mousedown\"",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "callback function for this event",
+              "type": "EventListener",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "options for [addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener).",
+              "type": "any",
+              "default": "{}"
+            },
+            {
+              "name": "customTarget",
+              "comment": "If needed, this is an optional parameter to set another event target that's not the canvas element itself. See [Technical Notes guide](/guide/Technical-notes-9000.html) for use cases.\n",
+              "type": "Element",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "bindDoc",
+      "source": [
+        [
+          "src/Space.ts",
+          343,
+          9
+        ]
+      ],
+      "id": 3636,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.bindDoc",
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "",
+              "type": "EventListener",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "",
+              "type": "any",
+              "default": "{}"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "bindKeyboard",
+      "source": [
+        [
+          "src/Space.ts",
+          423,
+          14
+        ]
+      ],
+      "id": 3655,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.bindKeyboard",
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bind",
+              "comment": "",
+              "type": "boolean",
+              "default": "true"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "bindMouse",
+      "source": [
+        [
+          "src/Space.ts",
+          364,
+          11
+        ]
+      ],
+      "id": 3646,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.bindMouse",
+      "signatures": [
+        {
+          "comment": "A convenient method to bind (or unbind) all mouse events in canvas element.\nAll [`IPlayer`](#link) objects added to this space that implement an `action` callback property will receive mouse event callbacks.\nThe types of mouse actions are defined by [`UIPointerActions`](#link) constants: \"up\", \"down\", \"move\", \"drag\", \"drop\", \"over\", and \"out\".",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bind",
+              "comment": "a boolean value to bind mouse events if set to `true`. If `false`, all mouse events will be unbound. Default is true.",
+              "type": "boolean",
+              "default": "true"
+            },
+            {
+              "name": "customTarget",
+              "comment": "If needed, this is an optional parameter to set another event target that's not the canvas element itself. See [Technical Notes guide](/guide/Technical-notes-9000.html) for use cases.",
+              "type": "Element",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "see",
+              "text": "[`Space.add`](#link)\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bindTouch",
+      "source": [
+        [
+          "src/Space.ts",
+          405,
+          11
+        ]
+      ],
+      "id": 3650,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.bindTouch",
+      "signatures": [
+        {
+          "comment": "A convenient method to bind (or unbind) all touch events in canvas element.\nAll [`IPlayer`](#link) objects added to this space that implement an `action` callback property will receive touch event callbacks.\nThe types of mouse actions are defined by [`UIPointerActions`](#link) constants: \"up\", \"down\", \"move\", \"drag\", \"drop\", \"over\", and \"out\".",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bind",
+              "comment": "a boolean value to bind touch events if set to `true`. If `false`, all mouse events will be unbound. Default is true.",
+              "type": "boolean",
+              "default": "true"
+            },
+            {
+              "name": "passive",
+              "comment": "a boolean value to set passive mode, ie, it won't block scrolling. Default is false.",
+              "type": "boolean",
+              "default": "false"
+            },
+            {
+              "name": "customTarget",
+              "comment": "If needed, this is an optional parameter to set another event target that's not the canvas element itself. See [Technical Notes guide](/guide/Technical-notes-9000.html) for use cases.",
+              "type": "Element",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "see",
+              "text": "[`Space.add`](#link)\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clear",
+      "source": [
+        [
+          "src/Canvas.ts",
+          331,
+          7
+        ]
+      ],
+      "id": 3597,
+      "flags": {},
+      "overrides": "Space.clear",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Clear the canvas with its background color. Overrides Space's `clear` function.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bg",
+              "comment": "Optionally specify a custom background color in hex or rgba string, or \"transparent\". If not defined, it will use its `bgcolor` property as background color to clear the canvas.\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "clearOffscreen",
+      "source": [
+        [
+          "src/Canvas.ts",
+          357,
+          16
+        ]
+      ],
+      "id": 3600,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Similiar to `clear()` but clear the offscreen canvas instead",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bg",
+              "comment": "Optionally specify a custom background color in hex or rgba string, or \"transparent\". If not defined, it will use its `bgcolor` property as background color to clear the canvas.\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "dispose",
+      "source": [
+        [
+          "src/Canvas.ts",
+          390,
+          9
+        ]
+      ],
+      "id": 3606,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Dispose of browser resources held by this space and remove all players. Call this before unmounting the canvas.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "getForm",
+      "source": [
+        [
+          "src/Canvas.ts",
+          292,
+          16
+        ]
+      ],
+      "id": 3587,
+      "flags": {
+        "isPublic": true
+      },
+      "overrides": "Space.getForm",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a new `CanvasForm` for drawing",
+          "returns": "CanvasForm",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": [
+            {
+              "tag": "see",
+              "text": "`CanvasForm`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "minFrameTime",
+      "source": [
+        [
+          "src/Space.ts",
+          52,
+          14
+        ]
+      ],
+      "id": 3726,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.minFrameTime",
+      "signatures": [
+        {
+          "comment": "Set a minimum frame time",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ms",
+              "comment": "at least this amount of miniseconds must have elapsed before frame advances\n",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "pause",
+      "source": [
+        [
+          "src/Space.ts",
+          173,
+          7
+        ]
+      ],
+      "id": 3742,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.pause",
+      "signatures": [
+        {
+          "comment": "Pause the animation.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "toggle",
+              "comment": "a boolean value to set if this function call should be a toggle (between pause and resume)\n",
+              "type": "boolean",
+              "default": "false"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "play",
+      "source": [
+        [
+          "src/Space.ts",
+          107,
+          6
+        ]
+      ],
+      "id": 3737,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.play",
+      "signatures": [
+        {
+          "comment": "Main play loop. This implements `window.requestAnimationFrame` and calls it recursively.\nYou may override this `play()` function to implement your own animation loop.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "time",
+              "comment": "current time\n",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "playItems",
+      "source": [
+        [
+          "src/Canvas.ts",
+          375,
+          21
+        ]
+      ],
+      "id": 3603,
+      "flags": {
+        "isProtected": true
+      },
+      "overrides": "Space.playItems",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Main animation function.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "time",
+              "comment": "current time\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "playOnce",
+      "source": [
+        [
+          "src/Space.ts",
+          202,
+          10
+        ]
+      ],
+      "id": 3750,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.playOnce",
+      "signatures": [
+        {
+          "comment": "Play animation loop once. Optionally set a `duration` time to play for that specific duration.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "duration",
+              "comment": "a value in millisecond to specify a time period to play before stopping, or `-1` to play forever\n",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "recorder",
+      "source": [
+        [
+          "src/Canvas.ts",
+          410,
+          10
+        ]
+      ],
+      "id": 3608,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Get a [`MediaRecorder`](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder) to record the current CanvasSpace. You can then call its `start()` function to start recording, and `stop()` to either download the video file or handle the blob data in the callback function you provided.",
+          "returns": "MediaRecorder",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "downloadOrCallback",
+              "comment": "Either `true` to download the video, or provide a callback function to handle the Blob data, when recording is completed.",
+              "type": "boolean |  Fn(blobURL:string)",
+              "default": false
+            },
+            {
+              "name": "filetype",
+              "comment": "video format. Default is \"webm\".",
+              "type": "string",
+              "default": "\"webm\""
+            },
+            {
+              "name": "bitrate",
+              "comment": "bitrate per second",
+              "type": "number",
+              "default": "15000000"
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`let rec = space.recorder(true); rec.start(); setTimeout( () => rec.stop(), 5000); // record 5s of video and download the file`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "refresh",
+      "source": [
+        [
+          "src/Space.ts",
+          42,
+          9
+        ]
+      ],
+      "id": 3723,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.refresh",
+      "signatures": [
+        {
+          "comment": "Set whether the rendering should be repainted on each frame.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "b",
+              "comment": "a boolean value to set whether to repaint each frame\n",
+              "type": "boolean",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "remove",
+      "source": [
+        [
+          "src/Space.ts",
+          87,
+          8
+        ]
+      ],
+      "id": 3732,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.remove",
+      "signatures": [
+        {
+          "comment": "Remove a player from this Space.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "player",
+              "comment": "an IPlayer that has an `animateID` property\n",
+              "type": "IPlayer",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "removeAll",
+      "source": [
+        [
+          "src/Space.ts",
+          96,
+          11
+        ]
+      ],
+      "id": 3735,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.removeAll",
+      "signatures": [
+        {
+          "comment": "Remove all players from this Space.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "render",
+      "source": [
+        [
+          "src/Space.ts",
+          212,
+          18
+        ]
+      ],
+      "id": 3753,
+      "flags": {
+        "isProtected": true
+      },
+      "overrides": false,
+      "inherits": "Space.render",
+      "signatures": [
+        {
+          "comment": "Custom rendering.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "context",
+              "comment": "rendering context\n",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "replay",
+      "source": [
+        [
+          "src/Space.ts",
+          136,
+          8
+        ]
+      ],
+      "id": 3740,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.replay",
+      "signatures": [
+        {
+          "comment": "Replay the animation after [`Space.stop`](#link). This resets the end-time counter.\nYou may also use [`Space.pause`](#link) and [`resume`](#link) for temporary pause.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "resize",
+      "source": [
+        [
+          "src/Canvas.ts",
+          192,
+          8
+        ]
+      ],
+      "id": 3568,
+      "flags": {},
+      "overrides": "Space.resize",
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "This overrides Space's `resize` function. It's used as a callback function for window's resize event and not usually called directly. You can keep track of resize events with `resize: (bound ,evt)` callback in your player objects.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "b",
+              "comment": "a Bound object to resize to",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "Optionally pass a resize event",
+              "type": "Event",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "see",
+              "text": "Space.add\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "resume",
+      "source": [
+        [
+          "src/Space.ts",
+          182,
+          8
+        ]
+      ],
+      "id": 3745,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.resume",
+      "signatures": [
+        {
+          "comment": "Resume the pause animation.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "setup",
+      "source": [
+        [
+          "src/Canvas.ts",
+          143,
+          7
+        ]
+      ],
+      "id": 3561,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Set up various options for CanvasSpace. The `opt` parameter is an object with the following fields. This is usually set during instantiation, eg `new CanvasSpace(...).setup( { opt } )`",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "opt",
+              "comment": "a [`CanvasSpaceOptions`](#link) object with optional settings, ie `{ bgcolor:string, resize:boolean, retina:boolean, offscreen:boolean, pixelDensity:number }`.",
+              "type": "CanvasSpaceOptions",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`space.setup({ bgcolor: \"#f00\", retina: true, resize: true })`\n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stop",
+      "source": [
+        [
+          "src/Space.ts",
+          192,
+          6
+        ]
+      ],
+      "id": 3747,
+      "flags": {},
+      "overrides": false,
+      "inherits": "Space.stop",
+      "signatures": [
+        {
+          "comment": "Specify when the animation should stop: immediately, after a time period, or never stops.",
+          "returns": "this",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "t",
+              "comment": "a value in millisecond to specify a time period to play before stopping, or `-1` to play forever, or `0` to end immediately. Default is 0 which will stop the animation immediately.\n",
+              "type": "number",
+              "default": "0"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "touchesToPoints",
+      "source": [
+        [
+          "src/Space.ts",
+          446,
+          17
+        ]
+      ],
+      "id": 3658,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.touchesToPoints",
+      "signatures": [
+        {
+          "comment": "A convenient method to convert the touch points in a touch event to an array of Pts.",
+          "returns": "Pt[]",
+          "returns_comment": "an array of Pt, whose origin position (0,0) is offset to the top-left of this space\n",
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "a touch event which contains touches, changedTouches, and targetTouches list",
+              "type": "TouchEvent",
+              "default": false
+            },
+            {
+              "name": "which",
+              "comment": "a string to select a touches list: \"touches\", \"changedTouches\", or \"targetTouches\". Default is \"touches\"",
+              "type": "TouchPointsKey",
+              "default": "\"touches\""
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "unbindCanvas",
+      "source": [
+        [
+          "src/Space.ts",
+          337,
+          14
+        ]
+      ],
+      "id": 3630,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.unbindCanvas",
+      "signatures": [
+        {
+          "comment": "Unbind a callback from the event listener.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "an event string such as \"mousedown\"",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "callback function to unbind",
+              "type": "EventListener",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "options for [removeEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener). This should match the options set in bindCanvas.",
+              "type": "any",
+              "default": "{}"
+            },
+            {
+              "name": "customTarget",
+              "comment": "If customTarget is set in bindCanvas, you'll need to pass the same instance here to unbind\n",
+              "type": "Element",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "unbindDoc",
+      "source": [
+        [
+          "src/Space.ts",
+          349,
+          11
+        ]
+      ],
+      "id": 3641,
+      "flags": {},
+      "overrides": false,
+      "inherits": "MultiTouchSpace.unbindDoc",
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "callback",
+              "comment": "",
+              "type": "EventListener",
+              "default": false
+            },
+            {
+              "name": "options",
+              "comment": "",
+              "type": "any",
+              "default": "{}"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "bound",
+      "source": [
+        [
+          "src/Space.ts",
+          16,
+          17
+        ]
+      ],
+      "id": 3704,
+      "flags": {
+        "isProtected": true
+      },
+      "type": "bound",
+      "overrides": false,
+      "inherits": "Space.bound",
+      "comment": ""
+    },
+    {
+      "name": "id",
+      "source": [
+        [
+          "src/Space.ts",
+          15,
+          4
+        ]
+      ],
+      "id": 3703,
+      "flags": {},
+      "type": "id",
+      "overrides": false,
+      "inherits": "Space.id",
+      "comment": ""
+    },
+    {
+      "name": "playerCount",
+      "source": [
+        [
+          "src/Space.ts",
+          20,
+          23
+        ]
+      ],
+      "id": 3711,
+      "flags": {
+        "isProtected": true
+      },
+      "type": "playerCount",
+      "overrides": false,
+      "inherits": "Space.playerCount",
+      "comment": ""
+    },
+    {
+      "name": "players",
+      "source": [
+        [
+          "src/Space.ts",
+          19,
+          19
+        ]
+      ],
+      "id": 3710,
+      "flags": {
+        "isProtected": true
+      },
+      "type": "players",
+      "overrides": false,
+      "inherits": "Space.players",
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [
+    "MultiTouchSpace"
+  ],
+  "implements": []
+}

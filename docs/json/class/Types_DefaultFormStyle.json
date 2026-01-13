@@ -1,0 +1,28 @@
+{
+  "name": "DefaultFormStyle",
+  "source": [
+    [
+      "src/Types.ts",
+      220,
+      28
+    ]
+  ],
+  "kind": "Typealias",
+  "id": 845,
+  "comment": "Typescript type: DefaultFormStyle represents a default object for visual styles such as fill, stroke, line width, and others.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [],
+  "flags": {},
+  "extends": [],
+  "implements": [],
+  "type_alias": [
+    "{ fillStyle:`string",
+    "CanvasGradient",
+    "CanvasPattern`, globalAlpha:`number`, lineCap:`string`, lineJoin:`string`, lineWidth:`number`, strokeStyle:`string",
+    "CanvasGradient",
+    "CanvasPattern` }"
+  ]
+}

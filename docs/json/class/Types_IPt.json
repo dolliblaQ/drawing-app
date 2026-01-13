@@ -1,0 +1,94 @@
+{
+  "name": "IPt",
+  "source": [
+    [
+      "src/Types.ts",
+      10,
+      20
+    ]
+  ],
+  "kind": "Interface",
+  "id": 434,
+  "comment": "Typescript interface: IPt is an interface that represents an object with x, y, z, w properties.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [],
+  "variables": [],
+  "properties": [
+    {
+      "name": "w",
+      "source": [
+        [
+          "src/Types.ts",
+          14,
+          3
+        ]
+      ],
+      "id": 438,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "w",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "x",
+      "source": [
+        [
+          "src/Types.ts",
+          11,
+          3
+        ]
+      ],
+      "id": 435,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "x",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "y",
+      "source": [
+        [
+          "src/Types.ts",
+          12,
+          3
+        ]
+      ],
+      "id": 436,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "y",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "z",
+      "source": [
+        [
+          "src/Types.ts",
+          13,
+          3
+        ]
+      ],
+      "id": 437,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "z",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

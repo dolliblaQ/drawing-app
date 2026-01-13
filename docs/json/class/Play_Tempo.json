@@ -1,0 +1,386 @@
+{
+  "name": "Tempo",
+  "source": [
+    [
+      "src/Play.ts",
+      9,
+      18
+    ]
+  ],
+  "kind": "Class",
+  "id": 6958,
+  "comment": "Tempo helps you create synchronized and rhythmic animations.",
+  "constructor": [
+    {
+      "name": "constructor",
+      "source": [
+        [
+          "src/Play.ts",
+          16,
+          26
+        ]
+      ],
+      "id": 6967,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Construct a new Tempo instance by beats-per-minute. Alternatively, you can use [`Tempo.fromBeat`](#link) to create from milliseconds.",
+          "returns": "Tempo",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bpm",
+              "comment": "beats per minute\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "name": "bpm",
+      "source": [
+        [
+          "src/Play.ts",
+          37,
+          9
+        ],
+        [
+          "src/Play.ts",
+          38,
+          9
+        ]
+      ],
+      "id": 6973,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Beats-per-minute value",
+      "getter": {
+        "type": "number"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "n",
+          "comment": "",
+          "type": "number",
+          "default": false
+        }
+      }
+    },
+    {
+      "name": "ms",
+      "source": [
+        [
+          "src/Play.ts",
+          46,
+          8
+        ],
+        [
+          "src/Play.ts",
+          47,
+          8
+        ]
+      ],
+      "id": 6977,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "comment": "Milliseconds per beat (Note that this is derived from the bpm value).",
+      "getter": {
+        "type": "number"
+      },
+      "setter": {
+        "type": "void",
+        "parameters": {
+          "name": "n",
+          "comment": "",
+          "type": "number",
+          "default": false
+        }
+      }
+    }
+  ],
+  "methods": [
+    {
+      "name": "action",
+      "source": [
+        [
+          "src/Play.ts",
+          154,
+          8
+        ]
+      ],
+      "id": 7001,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "IPlayer interface. Not implementated.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "px",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "py",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "Event",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "animate",
+      "source": [
+        [
+          "src/Play.ts",
+          140,
+          9
+        ]
+      ],
+      "id": 6993,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "IPlayer interface. Internal implementation that calls `track( time )`.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "time",
+              "comment": "",
+              "type": "any",
+              "default": false
+            },
+            {
+              "name": "ftime",
+              "comment": "",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "every",
+      "source": [
+        [
+          "src/Play.ts",
+          74,
+          7
+        ]
+      ],
+      "id": 6984,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "This is a core function that let you specify a rhythm and then define responses by calling the `start` and `progress` functions from the returned object. See [Animation guide](../guide/Animation-0700.html) for more details.\nThe `start` function lets you set a callback on every start. It takes a function ([`ITempoStartFn`](#link)).\nThe `progress` function lets you set a callback during progress. It takes a function ([`ITempoProgressFn`](#link)). Both functions let you optionally specify a time offset and a custom name.\nSee [Animation guide](../guide/animation-0700.html) for more details.",
+          "returns": "ITempoResponses",
+          "returns_comment": "an object with chainable functions\n",
+          "parameters": [
+            {
+              "name": "beats",
+              "comment": "a rhythm in beats as a number or an array of numbers",
+              "type": "number | number[]",
+              "default": false
+            }
+          ],
+          "tags": [
+            {
+              "tag": "example",
+              "text": "`tempo.every(2).start( (count) => ... )`, `tempo.every([2,4,6]).progress( (count, t) => ... )`"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "resize",
+      "source": [
+        [
+          "src/Play.ts",
+          147,
+          8
+        ]
+      ],
+      "id": 6997,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "IPlayer interface. Not implementated.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "Event",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "stop",
+      "source": [
+        [
+          "src/Play.ts",
+          132,
+          6
+        ]
+      ],
+      "id": 6990,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Remove a `start` or `progress` callback function from the list of callbacks. See [`Tempo.every`](#link) for details",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "name",
+              "comment": "a name string specified when creating the callback function.\n",
+              "type": "string",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "track",
+      "source": [
+        [
+          "src/Play.ts",
+          99,
+          7
+        ]
+      ],
+      "id": 6987,
+      "flags": {},
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Usually you can add a tempo instance to a space via [`Space.add`](#link) and it will track time automatically.\nBut if necessary, you can track time manually via this function.",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "time",
+              "comment": "current time in milliseconds\n",
+              "type": "any",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "fromBeat",
+      "source": [
+        [
+          "src/Play.ts",
+          30,
+          17
+        ]
+      ],
+      "id": 6970,
+      "flags": {
+        "isStatic": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "Create a new Tempo instance by specifying milliseconds-per-beat.",
+          "returns": "Tempo",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "ms",
+              "comment": "milliseconds per beat\n",
+              "type": "number",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "animateID",
+      "source": [
+        [
+          "src/Play.ts",
+          16,
+          18
+        ]
+      ],
+      "id": 6966,
+      "flags": {
+        "isPublic": true
+      },
+      "type": "animateID",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": [
+    "IPlayer"
+  ]
+}

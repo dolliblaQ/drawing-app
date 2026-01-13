@@ -1,0 +1,185 @@
+{
+  "name": "IPlayer",
+  "source": [
+    [
+      "src/Types.ts",
+      53,
+      24
+    ]
+  ],
+  "kind": "Interface",
+  "id": 439,
+  "comment": "Typescript interface: IPlayer is an interface that represents a \"player\" object that can be added into a Space.",
+  "constructor": [],
+  "accessors": [],
+  "methods": [
+    {
+      "name": "action",
+      "source": [
+        [
+          "src/Types.ts",
+          57,
+          8
+        ]
+      ],
+      "id": 446,
+      "flags": {
+        "isOptional": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "type",
+              "comment": "",
+              "type": "string",
+              "default": false
+            },
+            {
+              "name": "px",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "py",
+              "comment": "",
+              "type": "number",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "Event",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "resize",
+      "source": [
+        [
+          "src/Types.ts",
+          56,
+          8
+        ]
+      ],
+      "id": 442,
+      "flags": {
+        "isOptional": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "evt",
+              "comment": "",
+              "type": "Event",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    },
+    {
+      "name": "start",
+      "source": [
+        [
+          "src/Types.ts",
+          58,
+          7
+        ]
+      ],
+      "id": 452,
+      "flags": {
+        "isOptional": true
+      },
+      "overrides": false,
+      "inherits": false,
+      "signatures": [
+        {
+          "comment": "",
+          "returns": "void",
+          "returns_comment": false,
+          "parameters": [
+            {
+              "name": "bound",
+              "comment": "",
+              "type": "Bound",
+              "default": false
+            },
+            {
+              "name": "space",
+              "comment": "",
+              "type": "Space",
+              "default": false
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  ],
+  "variables": [],
+  "properties": [
+    {
+      "name": "animate",
+      "source": [
+        [
+          "src/Types.ts",
+          55,
+          9
+        ]
+      ],
+      "id": 441,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "animate",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    },
+    {
+      "name": "animateID",
+      "source": [
+        [
+          "src/Types.ts",
+          54,
+          11
+        ]
+      ],
+      "id": 440,
+      "flags": {
+        "isOptional": true
+      },
+      "type": "animateID",
+      "overrides": false,
+      "inherits": false,
+      "comment": ""
+    }
+  ],
+  "flags": {},
+  "extends": [],
+  "implements": []
+}

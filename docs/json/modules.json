@@ -1,0 +1,115 @@
+{
+  "Canvas": [
+    "CanvasForm",
+    "CanvasSpace"
+  ],
+  "Color": [
+    "Color"
+  ],
+  "Create": [
+    "Create",
+    "Delaunay",
+    "Noise"
+  ],
+  "Dom": [
+    "DOMSpace",
+    "HTMLForm",
+    "HTMLSpace"
+  ],
+  "Form": [
+    "Font",
+    "Form",
+    "VisualForm"
+  ],
+  "Image": [
+    "Img"
+  ],
+  "LinearAlgebra": [
+    "Mat",
+    "Vec"
+  ],
+  "Num": [
+    "Geom",
+    "Num",
+    "Range",
+    "Shaping"
+  ],
+  "Op": [
+    "Circle",
+    "Curve",
+    "Line",
+    "Polygon",
+    "Rectangle",
+    "Triangle"
+  ],
+  "Physics": [
+    "Body",
+    "Particle",
+    "World"
+  ],
+  "Play": [
+    "Sound",
+    "Tempo"
+  ],
+  "Pt": [
+    "Bound",
+    "Group",
+    "Pt"
+  ],
+  "Space": [
+    "MultiTouchSpace",
+    "Space"
+  ],
+  "Svg": [
+    "SVGForm",
+    "SVGSpace"
+  ],
+  "Types": [
+    "IPlayer",
+    "IPt",
+    "ISpacePlayers",
+    "ITimer",
+    "MultiTouchElement",
+    "PtsCanvasRenderingContext2D",
+    "AnimateCallbackFn",
+    "CanvasPatternRepetition",
+    "CanvasSpaceOptions",
+    "ColorType",
+    "DOMFormContext",
+    "DefaultFormStyle",
+    "DelaunayMesh",
+    "DelaunayShape",
+    "GroupLike",
+    "ISoundAnalyzer",
+    "ITempoListener",
+    "ITempoProgressFn",
+    "ITempoResponses",
+    "ITempoStartFn",
+    "IntersectContext",
+    "PtIterable",
+    "PtLike",
+    "PtLikeIterable",
+    "SoundType",
+    "TouchPointsKey",
+    "UIHandler",
+    "WarningType"
+  ],
+  "Typography": [
+    "Typography"
+  ],
+  "UI": [
+    "UI",
+    "UIButton",
+    "UIDragger",
+    "UIPointerActions",
+    "UIShape"
+  ],
+  "Util": [
+    "Util",
+    "Const"
+  ],
+  "uheprng": [
+    "Mash",
+    "default"
+  ]
+}
